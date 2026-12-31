@@ -111,18 +111,3 @@ Record a 5–10 minute MP4/MOV named `GenAI_PR1_Abhiraj_Medhat_GRID.mp4` (adjust
 
 > I used an AI assistant to help plan the project structure, explain concepts, and draft starter code. I reviewed and tested the code, ran the experiments, verified the outputs, and edited the final explanations in my own words. All measured results and screenshots are from my own execution. (Edit this declaration to accurately describe your actual use.)
 
-## 11. Before submission
-
-- [ ] `.gitignore` was created before the first commit.
-- [ ] `.env` is local only; repository search finds no API key.
-- [ ] Notebook runs from Restart & Run All.
-- [ ] 30 held-out tweets are sampled correctly.
-- [ ] All five prompting techniques have measured results.
-- [ ] Temperature, Top-P, Top-K, seed/repeatability tests are documented.
-- [ ] Tool comparison, Blueprint, Gem/Skill and mini-lab evidence are complete.
-- [ ] App has four working tabs and saves feedback.
-- [ ] At least 15 real ratings are recorded.
-- [ ] Eight robustness tests are run and documented.
-- [ ] Six screenshots are included.
-- [ ] Video is 5–10 minutes and link is added above.
-- [ ] At least three meaningful Git commits exist.
