@@ -1,6 +1,6 @@
 # Generative AI PR1 — Prompt Lab
 
-## Stremlit Link: https://genai-pr1-prompt-lab-itm5ixbxegdytukxlakcwl.streamlit.app/
+**Stremlit Link: https://genai-pr1-prompt-lab-itm5ixbxegdytukxlakcwl.streamlit.app/**
 
 
 **RED & WHITE SKILL EDUCATION**  
