@@ -1,5 +1,8 @@
 # Generative AI PR1 — Prompt Lab
 
+## Stremlit Link: https://genai-pr1-prompt-lab-itm5ixbxegdytukxlakcwl.streamlit.app/
+
+
 **RED & WHITE SKILL EDUCATION**  
 Gemini-powered Streamlit application for prompt engineering experiments, parameter tuning, and a feedback loop.
 
